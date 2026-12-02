@@ -2,6 +2,17 @@
 
 👍 [Next.js 공식 문서](https://nextjs.org/docs)
 
+## 2026.12.02 (Week 14)
+
+### Next.js의 스타일
+
+- Tailwind CSS
+- CSS Modules
+- Global CSS
+- External Stylesheets
+- Sass (Guide)
+- CSS-in-JS (Guide)
+
 ## 2026.11.25 (Week 13)
 
 ### Fetch의 이해
